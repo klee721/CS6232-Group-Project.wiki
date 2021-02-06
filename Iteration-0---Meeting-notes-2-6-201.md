@@ -16,7 +16,7 @@ Book appointments
 
 Iteration -0
 
-repository  -- Kyle 
-(user stories , pdf version of backlog) -- Kyle (send email to Professor)
-intial mockups or drawings of application pages -- Jordan 
-pdf version of ERD -- Siva 
+* repository  -- Kyle 
+* (user stories , pdf version of backlog) -- Kyle (send email to Professor)
+* intial mockups or drawings of application pages -- Jordan 
+* pdf version of ERD -- Siva 
