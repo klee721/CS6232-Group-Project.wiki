@@ -2,8 +2,8 @@ Welcome to the CS6232-Group-Project wiki!
 
 cs6232-g3
 Kyle Lee klee25@my.westga.edu
-Jordan Barron - 
-Sivanath Peddakotla
+Jordan Barron - jbarron8@my.westga.edu
+Sivanath Peddakotla -speddak1@my.westga.edu
 
 Project Purpose:
 
