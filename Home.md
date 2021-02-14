@@ -11,3 +11,6 @@ The project is a DB management application for a clinic. The application will pr
 
 Backlog and bug tracking:
 We will have a work backlog that we manage on Jira:  https://klee25.atlassian.net/browse/G3CLIN
+
+Mockups:
+[mockups link](https://drive.google.com/drive/folders/1alYpe1mBNMq09lFfQXzzFoZcljMjUUuk?usp=sharing)
