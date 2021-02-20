@@ -7,3 +7,5 @@
 
 
 A zip file containing all of these in PDF form has been upload to Kyle's Iteration 0 submission page on Moodle
+
+Going forward, all of the Iteration 0 documents are packaged in the Misc folder within the project repo and can be adjusted/committed accordingly 
