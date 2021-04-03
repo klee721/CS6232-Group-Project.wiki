@@ -1,7 +1,8 @@
 TODO:
+
 Everyone
 * TAB order!
-*Update Jira!
+* Update Jira!
 
 Kyle - 
 * Add user NAME to dashboard
